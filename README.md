@@ -176,12 +176,9 @@ ALTER TABLE questions ADD COLUMN new_field VARCHAR(255);
 ## 👨‍💻 المطور
 
 **Hakim Bouzourdaz**
-- البريد الإلكتروني: hakim@example.com
-- GitHub: [@hakimbouzourdaz](https://github.com/hakimbouzourdaz)
+- البريد الإلكتروني: hbouzourdaz@gmail.com
+- GitHub: [@hakimbouzourdaz](https://github.com/hbouzourdaz)
 
-## 🙏 الشكر
-
-شكر خاص لجميع المساهمين والمستخدمين الذين ساعدوا في تطوير هذه المنصة.
 
 ---
 
